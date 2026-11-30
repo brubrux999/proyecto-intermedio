@@ -1,0 +1,11 @@
+# Para las notebooks
+jupyterlab==4.6.3
+ipykernel==7.3.0
+
+# Para el funcionamiento del programa
+sympy==1.14.0
+numpy==2.3.5
+matplotlib==3.11.1
+
+# Filtro de git para no versionar salidas de notebooks
+nbstripout==0.9.1
