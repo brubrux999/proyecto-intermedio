@@ -1,6 +1,7 @@
 import sympy as sp
 import matplotlib.pyplot as plt
 import numpy as np
+from symbols_and_constants import colors
 
 class Plotter:
 
@@ -8,7 +9,7 @@ class Plotter:
         self,
         nrows=1, ncols=1, figsize=(6,6),
         grid=True, legend=True,
-        colors=["#7961A8", "#5686B5", "#59A68D", "#D58C91"]
+        colors=colors["quantum"]
     ):
         # Numero de filas y columnas de la figura
         self.nrows = nrows
