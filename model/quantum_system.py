@@ -1,19 +1,20 @@
 import sympy as sp
 import math_tools as mt
 from wave_functions import WaveFunction
+from symbols_and_constants import *
 
 class QuantumSystem():
 
-    def __init__(self, x, potential):
+    def __init__(self, x, potential, m=m, hbar=hbar, E=E):
         # Recibe el potencial y la variable a la que depende
         self._x = x
         self._potential = potential
-        self._L = sp.Symbol("L", positive=True) # Debería estar como propiedad del potencial
+        self._L = self._potential.width
 
         # Símbolos de la partícula
-        self._m = sp.Symbol("m", positive=True)
-        self._hbar = sp.Symbol(r"hbar", positive=True)
-        self._E = sp.Symbol("E", positive=True)
+        self._m = m
+        self._hbar = hbar
+        self._E = E
 
         # Función incógnita
         self._psi = sp.Function("psi")

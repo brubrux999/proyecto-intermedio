@@ -58,13 +58,9 @@ class HarmonicOscillator(Potential):
 
 class InfiniteWell(Potential):
 
-    def __init__(self, x, L=None):
+    def __init__(self, x, L):
         self._x = x
-
-        if L == None:
-            self._L = sp.Symbol("L", positive=True)
-        else:
-            self._L = sp.Integer(L)
+        self._L = L
 
         # Solo nos interesa la solución dentro del pozo, donde V(x) = 0
         self._expr = sp.Integer(0)
