@@ -1,7 +1,7 @@
 import sympy as sp
 import matplotlib.pyplot as plt
 import numpy as np
-from symbols_and_constants import colors
+from model.symbols_and_constants import colors
 
 class Plotter:
 

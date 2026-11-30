@@ -1,3 +1,5 @@
+import sympy as sp
+
 # Símbolos globales
 x, p = sp.symbols("x p", real=True)
 
