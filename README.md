@@ -55,6 +55,10 @@ These solutions were verified in `"02-solucion.ipynb"`, and plots such as the on
 
 !["Gráfica de ejemplo"](./tests/images/readme.png)
 
+## :bulb: Conclusion
+
+A program was developed that can find solutions for quantum systems—starting with the simplest case, the potential well—while possessing a sufficiently robust object-oriented structure to allow for the continued implementation of further tools, systems, and enhancements.
+
 ## :soon: Future Updates
 
 Through continuous learning with SymPy, the aim is to apply the knowledge gained to add to or modify the project's features and structure. These include the following:
