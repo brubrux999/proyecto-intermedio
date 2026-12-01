@@ -1,7 +1,7 @@
 import sympy as sp
 import matplotlib.pyplot as plt
 import numpy as np
-from symbols_and_constants import colors
+from model.symbols_and_constants import colors
 
 class Plotter:
 
@@ -35,7 +35,10 @@ class Plotter:
         ax.set_title(title)
         ax.set_xlabel(xlabel)
         ax.set_ylabel(ylabel)
-        ax.grid(self.grid, alpha=0.2)
+        if self.grid:
+            ax.grid(self.grid, alpha=0.2)
+        else:
+            ax.grid(self.grid)
         if self.legend:
             ax.legend()
 

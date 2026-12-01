@@ -1,7 +1,7 @@
 import sympy as sp
-import math_tools as mt
-from wave_functions import WaveFunction
-from symbols_and_constants import *
+import model.math_tools as mt
+from model.wave_functions import WaveFunction
+from model.symbols_and_constants import *
 
 class QuantumSystem():
 
